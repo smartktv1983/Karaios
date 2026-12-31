@@ -1,0 +1,41 @@
+name: tv_karaoke_remote
+description: "Remote điều khiển Karaoke - Bản chuẩn AnhBaoTV"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^3.0.3
+  youtube_explode_dart: ^3.1.0
+  # Bộ ba phiên bản ổn định nhất cho SDK 33
+  mobile_scanner: ^3.5.6
+  wakelock_plus: 1.1.4
+  speech_to_text: ^6.6.0
+  shared_preferences: ^2.2.3
+  permission_handler: ^11.3.1
+  video_player: 2.9.2
+  marquee: ^2.2.3
+  crypto: 3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  change_app_package_name: ^1.5.0
+
+# Ép hệ thống dùng bản cũ để thoát hoàn toàn lỗi Jlink/Java 17
+dependency_overrides:
+  package_info_plus: 4.0.2
+  fading_edge_scrollview: 4.1.1
+  crypto: 3.0.3
+  path: 1.9.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/baokara_logo.png
+    - assets/wallpapers/
